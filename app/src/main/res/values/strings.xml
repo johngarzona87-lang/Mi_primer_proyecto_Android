@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SIAV</string>
+    <string name="login_title">Bienvenid@ al SIAV</string>
+    <string name="login_subtitle">Inicie sesión para continuar</string>
+    <string name="hint_username">Nombre de usuario o correo</string>
+    <string name="hint_password">Contraseña de acceso</string>
+    <string name="btn_login">Ingresar al Sistema</string>
+</resources>
